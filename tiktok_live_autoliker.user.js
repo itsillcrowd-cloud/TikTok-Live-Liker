@@ -1,4 +1,4 @@
-// ==UserScript==
+https://vt.tiktok.com/ZS9ayLXuKRpWh-IQn83/// ==UserScript==
 // @name         TikTok Live Auto Liker Pro
 // @namespace    http://tampermonkey.net/
 // @version      2.7.1
